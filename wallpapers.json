@@ -24,16 +24,16 @@
     "url_img": "https://image.tmdb.org/t/p/original/qqHFLg90IUSoTmSMpKOOW5RyqN3.jpg"
   },
   {
-    "title": "Hermanastras (2026)",
-    "location": "En esta encantadora e inusual comedia de acción, la hermanastra «malvada» de Cenicienta roba la varita del Hada Madrina y destruye la historia que conoce todo el mundo.",
-    "author": "TMDB",
-    "url_img": "https://image.tmdb.org/t/p/original/g1bEboMx1a8JCg1jXeDCh24RtgW.jpg"
-  },
-  {
     "title": "Puedes verlo todo (2026)",
     "location": "Treinta y cuatro días antes de ingresar en prisión, la famosa fundadora de Theranos, Elizabeth Holmes, invita a un equipo de rodaje escéptico a documentar cada uno de sus movimientos. Lo que comienza ...",
     "author": "TMDB",
     "url_img": "https://image.tmdb.org/t/p/original/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg"
+  },
+  {
+    "title": "Hermanastras (2026)",
+    "location": "En esta encantadora e inusual comedia de acción, la hermanastra «malvada» de Cenicienta roba la varita del Hada Madrina y destruye la historia que conoce todo el mundo.",
+    "author": "TMDB",
+    "url_img": "https://image.tmdb.org/t/p/original/g1bEboMx1a8JCg1jXeDCh24RtgW.jpg"
   },
   {
     "title": "Boiuna: La leyenda del Amazonas (2026)",
@@ -42,10 +42,10 @@
     "url_img": "https://image.tmdb.org/t/p/original/9nU0FKNefmhbgi2xXlvZchZsqwm.jpg"
   },
   {
-    "title": "Guardaespaldas por navidad (2026)",
-    "location": "Una estricta guardaespaldas viaja a un rancho de Montana con el famoso actor al que protege. Pero al fingir ser pareja por Navidad surge un amor real.",
+    "title": "No nos rendimos (2026)",
+    "location": "Una peligrosa banda irrumpe en la remota casa de un veterano atormentado por la culpa. Para sobrevivir, tendrá que unir fuerzas con unos nietos a los que apenas conoce.",
     "author": "TMDB",
-    "url_img": "https://image.tmdb.org/t/p/original/qHvap0vpfTBIbv7cnR0OyBRqQHG.jpg"
+    "url_img": "https://image.tmdb.org/t/p/original/hir35iIjs1FIzp7PrY1JK2Eg40n.jpg"
   },
   {
     "title": "Breeder (2026)",
@@ -54,10 +54,10 @@
     "url_img": "https://image.tmdb.org/t/p/original/jUZPTTNTlom7VaSesvAZpnL4IGe.jpg"
   },
   {
-    "title": "No nos rendimos (2026)",
-    "location": "Una peligrosa banda irrumpe en la remota casa de un veterano atormentado por la culpa. Para sobrevivir, tendrá que unir fuerzas con unos nietos a los que apenas conoce.",
+    "title": "Guardaespaldas por navidad (2026)",
+    "location": "Una estricta guardaespaldas viaja a un rancho de Montana con el famoso actor al que protege. Pero al fingir ser pareja por Navidad surge un amor real.",
     "author": "TMDB",
-    "url_img": "https://image.tmdb.org/t/p/original/hir35iIjs1FIzp7PrY1JK2Eg40n.jpg"
+    "url_img": "https://image.tmdb.org/t/p/original/qHvap0vpfTBIbv7cnR0OyBRqQHG.jpg"
   },
   {
     "title": "Mosquito Bowl: Un partido en plena guerra (2026)",
@@ -66,10 +66,10 @@
     "url_img": "https://image.tmdb.org/t/p/original/nfcXn5yvBejpbljQIBrTlOMQZoC.jpg"
   },
   {
-    "title": "La historia de Derry (2026)",
-    "location": "Siglos antes de Pennywise, tres jóvenes se adentran en el Bosque del Oeste, donde se topan con un aterrador espíritu ancestral.",
+    "title": "La venganza del Charro Negro (2026)",
+    "location": "espués de varios años, el temible Charro Negro regresa con un nuevo propósito: vengarse de Leo San Juan y cobrar una deuda que ha quedado pendiente. Para lograrlo, liberará a algunas de las criaturas ...",
     "author": "TMDB",
-    "url_img": "https://image.tmdb.org/t/p/original/z26LxXDMmAIzKr06FPDudCJyvsM.jpg"
+    "url_img": "https://image.tmdb.org/t/p/original/hWiWUU8GydzJkapzmBL6JMV7J6n.jpg"
   },
   {
     "title": "Hechizo: Bienvenidos a Hexe (2026)",
@@ -78,28 +78,22 @@
     "url_img": "https://image.tmdb.org/t/p/original/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg"
   },
   {
+    "title": "La historia de Derry (2026)",
+    "location": "Siglos antes de Pennywise, tres jóvenes se adentran en el Bosque del Oeste, donde se topan con un aterrador espíritu ancestral.",
+    "author": "TMDB",
+    "url_img": "https://image.tmdb.org/t/p/original/z26LxXDMmAIzKr06FPDudCJyvsM.jpg"
+  },
+  {
     "title": "El camino del pequeño guerrero (2026)",
     "location": "Jake es un SEAL de la Marina herido que se convierte en el mentor de su tímido sobrino Marc. Utilizando los principios de su formación militar, Jake enseña a Marc a ser un pequeño guerrero cuando empi...",
     "author": "TMDB",
     "url_img": "https://image.tmdb.org/t/p/original/vOByLZRhCIIItlSlCT7bYbI9MYL.jpg"
   },
   {
-    "title": "El Ángel Guardián (2026)",
-    "location": "Henry Fitzgerald, un agente gubernamental que vive apartado de la sociedad en Wyoming, diseña nuevos sistemas para una agencia de investigación armamentística. Cuando una firma de gestión de inversion...",
-    "author": "TMDB",
-    "url_img": "https://image.tmdb.org/t/p/original/hXcaOKFULsr7bawjAZJirYafMPb.jpg"
-  },
-  {
     "title": "La edad dorada (2022)",
     "location": "La Edad Dorada comienza en 1882 con la mudanza de la joven Marian Brook de la zona rural de Pensilvania a la ciudad de Nueva York después de la muerte de su padre para vivir con sus tías adineradas Ag...",
     "author": "TMDB",
     "url_img": "https://image.tmdb.org/t/p/original/afUVsProh46h31w2EvL7qyHXrqj.jpg"
-  },
-  {
-    "title": "The Voice (2011)",
-    "location": "Los cantantes aficionados compiten por los máximos honores en un concurso de canto de telerrealidad en el que los artistas famosos se emparejan con equipos de cantantes que entrenarán y guiarán hasta ...",
-    "author": "TMDB",
-    "url_img": "https://image.tmdb.org/t/p/original/a7T6Em0tUpEauMXosTWQ2q8SQCM.jpg"
   },
   {
     "title": "Shetland (2013)",
@@ -114,10 +108,10 @@
     "url_img": "https://image.tmdb.org/t/p/original/xhK9YCxNwnE0OB1SWvCY39heHQI.jpg"
   },
   {
-    "title": "Phineas y Ferb (2007)",
-    "location": "Phineas y Ferb son dos hermanastros que viven en compañía de su hermana y hermanastra Candace y sus padres Lynda y Lawrence en el pequeño pueblo de Danville. Ambos están insatisfechos con estar todo e...",
+    "title": "The Voice (2011)",
+    "location": "Los cantantes aficionados compiten por los máximos honores en un concurso de canto de telerrealidad en el que los artistas famosos se emparejan con equipos de cantantes que entrenarán y guiarán hasta ...",
     "author": "TMDB",
-    "url_img": "https://image.tmdb.org/t/p/original/5MWFjQ3NuNtNeOE9FdrVLeNMNPs.jpg"
+    "url_img": "https://image.tmdb.org/t/p/original/a7T6Em0tUpEauMXosTWQ2q8SQCM.jpg"
   },
   {
     "title": "Los Simpson (1989)",
@@ -130,6 +124,12 @@
     "location": "",
     "author": "TMDB",
     "url_img": "https://image.tmdb.org/t/p/original/hINekSpbcBxjnjGqmIm6I4bz2ab.jpg"
+  },
+  {
+    "title": "Phineas y Ferb (2007)",
+    "location": "Phineas y Ferb son dos hermanastros que viven en compañía de su hermana y hermanastra Candace y sus padres Lynda y Lawrence en el pequeño pueblo de Danville. Ambos están insatisfechos con estar todo e...",
+    "author": "TMDB",
+    "url_img": "https://image.tmdb.org/t/p/original/5MWFjQ3NuNtNeOE9FdrVLeNMNPs.jpg"
   },
   {
     "title": "Running Man (2010)",
@@ -156,16 +156,16 @@
     "url_img": "https://image.tmdb.org/t/p/original/hrfP9BQ4mOMZOa8nHbFJLSDHBLz.jpg"
   },
   {
-    "title": "Navy: Investigación criminal (2003)",
-    "location": "Gibbs, agente especial del servicio de investigación criminal de la armada, dirige un equipo extravagante para resolver crímenes que van desde el terrorismo y el espionaje.",
-    "author": "TMDB",
-    "url_img": "https://image.tmdb.org/t/p/original/rHKRZCBpDFSNc45kzyf665LJYp3.jpg"
-  },
-  {
     "title": "Coronation Street (1960)",
     "location": "Esta serie británica sigue las vidas de los residentes de la ficticia calle Coronation, situada en el gran Manchester, y que está conformada principalmente por gente de clase obrera.",
     "author": "TMDB",
     "url_img": "https://image.tmdb.org/t/p/original/5APjn4LnV5wWk5DXq7ZewT6zzP1.jpg"
+  },
+  {
+    "title": "Navy: Investigación criminal (2003)",
+    "location": "Gibbs, agente especial del servicio de investigación criminal de la armada, dirige un equipo extravagante para resolver crímenes que van desde el terrorismo y el espionaje.",
+    "author": "TMDB",
+    "url_img": "https://image.tmdb.org/t/p/original/rHKRZCBpDFSNc45kzyf665LJYp3.jpg"
   },
   {
     "title": "Raw (1993)",

@@ -12,16 +12,16 @@
     "url_img": "https://image.tmdb.org/t/p/original/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg"
   },
   {
-    "title": "Los juegos del hambre: Amanecer en la cosecha (2026)",
-    "location": "Explora Panem 24 años antes de la saga de Katniss, comenzando en la mañana de la cosecha de los 50º Juegos del Hambre, donde participa un joven Haymitch Abernathy.",
-    "author": "TMDB",
-    "url_img": "https://image.tmdb.org/t/p/original/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg"
-  },
-  {
     "title": "Clayface (2026)",
     "location": "El meteórico ascenso de Matt Hagen, desde chico de la calle en Gotham hasta promesa de Hollywood, se ve trágicamente truncado cuando las acciones de un jefe del crimen local lo dejan horriblemente des...",
     "author": "TMDB",
     "url_img": "https://image.tmdb.org/t/p/original/f1TVhqJJdxMvUsUDuKHS0ekgYkk.jpg"
+  },
+  {
+    "title": "Los juegos del hambre: Amanecer en la cosecha (2026)",
+    "location": "Explora Panem 24 años antes de la saga de Katniss, comenzando en la mañana de la cosecha de los 50º Juegos del Hambre, donde participa un joven Haymitch Abernathy.",
+    "author": "TMDB",
+    "url_img": "https://image.tmdb.org/t/p/original/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg"
   },
   {
     "title": "En busca del saco mágico (2026)",
@@ -54,6 +54,12 @@
     "url_img": "https://image.tmdb.org/t/p/original/rUxGujreICpOSF00TxqVbTNoSEA.jpg"
   },
   {
+    "title": "Dune: Parte dos (2024)",
+    "location": "Sigue el viaje mítico de Paul Atreides mientras se une a Chani y los Fremen en una guerra de venganza contra los conspiradores que destruyeron a su familia. Al enfrentarse a una elección entre el amor...",
+    "author": "TMDB",
+    "url_img": "https://image.tmdb.org/t/p/original/eZ239CUp1d6OryZEBPnO2n87gMG.jpg"
+  },
+  {
     "title": "En el corazón de la bestia (2026)",
     "location": "Tras sobrevivir a un brutal accidente aéreo, el oficial de las Fuerzas Especiales James Belmont y su perro de combate Odín intentarán regresar a la civilización desde un remoto lugar en medio de los p...",
     "author": "TMDB",
@@ -66,22 +72,16 @@
     "url_img": "https://image.tmdb.org/t/p/original/qqHFLg90IUSoTmSMpKOOW5RyqN3.jpg"
   },
   {
-    "title": "Dune: Parte dos (2024)",
-    "location": "Sigue el viaje mítico de Paul Atreides mientras se une a Chani y los Fremen en una guerra de venganza contra los conspiradores que destruyeron a su familia. Al enfrentarse a una elección entre el amor...",
+    "title": "Hechizo: Bienvenidos a Hexe (2026)",
+    "location": "Billie, una adolescente impulsiva y poco convencional, desata accidentalmente unos poderes mágicos secretos y sale disparada de los suburbios hacia un reino mágico llamado Hexe, donde la reciben Ms. Q...",
     "author": "TMDB",
-    "url_img": "https://image.tmdb.org/t/p/original/eZ239CUp1d6OryZEBPnO2n87gMG.jpg"
+    "url_img": "https://image.tmdb.org/t/p/original/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg"
   },
   {
     "title": "Hermanastras (2026)",
     "location": "En esta encantadora e inusual comedia de acción, la hermanastra «malvada» de Cenicienta roba la varita del Hada Madrina y destruye la historia que conoce todo el mundo.",
     "author": "TMDB",
     "url_img": "https://image.tmdb.org/t/p/original/g1bEboMx1a8JCg1jXeDCh24RtgW.jpg"
-  },
-  {
-    "title": "Hechizo: Bienvenidos a Hexe (2026)",
-    "location": "Billie, una adolescente impulsiva y poco convencional, desata accidentalmente unos poderes mágicos secretos y sale disparada de los suburbios hacia un reino mágico llamado Hexe, donde la reciben Ms. Q...",
-    "author": "TMDB",
-    "url_img": "https://image.tmdb.org/t/p/original/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg"
   },
   {
     "title": "Obsession (2026)",

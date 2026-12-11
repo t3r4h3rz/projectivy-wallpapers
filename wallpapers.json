@@ -9,7 +9,7 @@
     "title": "Vengadores: Doomsday (2026)",
     "location": "Los héroes más queridos de tres universos distintos son abocados a una colisión catastrófica donde tendrán que hacer frente a la mayor amenaza a su existencia hasta la fecha.",
     "author": "TMDB",
-    "url_img": "https://image.tmdb.org/t/p/original/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg"
+    "url_img": "https://image.tmdb.org/t/p/original/tXNt66khUBZcusc22INKCeGRr4l.jpg"
   },
   {
     "title": "Clayface (2026)",
@@ -21,7 +21,7 @@
     "title": "Spider-Man: Brand New Day (2026)",
     "location": "Han pasado cuatro años desde los acontecimientos de No Way Home, y Peter Parker ahora es un adulto que vive completamente solo, ha desaparecido voluntariamente de las vidas y recuerdos de quienes ama....",
     "author": "TMDB",
-    "url_img": "https://image.tmdb.org/t/p/original/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg"
+    "url_img": "https://image.tmdb.org/t/p/original/subj7knTn4DeS6KS7qI66EQKe9i.jpg"
   },
   {
     "title": "Los juegos del hambre: Amanecer en la cosecha (2026)",
@@ -48,6 +48,12 @@
     "url_img": "https://image.tmdb.org/t/p/original/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg"
   },
   {
+    "title": "Cómo robar un banco (2026)",
+    "location": "Un hombre desesperado planea un elaborado atraco contra el corrupto sistema financiero que arruinó su vida, con un grupo que documenta sus actos en redes sociales.",
+    "author": "TMDB",
+    "url_img": "https://image.tmdb.org/t/p/original/u8pxIGImNTfTFscsBuAxru7HMSF.jpg"
+  },
+  {
     "title": "Wildwood: El Bosque Salvaje (2026)",
     "location": "Prue y su compañero de clase Curtis se ven arrastrados a un bosque mágico poblado por criaturas encantadas, aliados leales y adversarios formidables, mientras emprenden una misión desesperada para res...",
     "author": "TMDB",
@@ -63,19 +69,7 @@
     "title": "The Gallerist (2026)",
     "location": "Una galerista desesperada por triunfar hace pasar un cadáver por arte y convierte su exposición en una arriesgada apuesta por la fama.",
     "author": "TMDB",
-    "url_img": "https://image.tmdb.org/t/p/original/rUxGujreICpOSF00TxqVbTNoSEA.jpg"
-  },
-  {
-    "title": "Cómo robar un banco (2026)",
-    "location": "Un hombre desesperado planea un elaborado atraco contra el corrupto sistema financiero que arruinó su vida, con un grupo que documenta sus actos en redes sociales.",
-    "author": "TMDB",
-    "url_img": "https://image.tmdb.org/t/p/original/u8pxIGImNTfTFscsBuAxru7HMSF.jpg"
-  },
-  {
-    "title": "ประเสริฐ (2026)",
-    "location": "",
-    "author": "TMDB",
-    "url_img": "https://image.tmdb.org/t/p/original/3xuYPJ9y8lYc7W0J5x5Np1rCrmM.jpg"
+    "url_img": "https://image.tmdb.org/t/p/original/wGhCtIvzi9GSV6v2WymX7GQfxuT.jpg"
   },
   {
     "title": "Dune: Parte dos (2024)",
@@ -84,10 +78,16 @@
     "url_img": "https://image.tmdb.org/t/p/original/eZ239CUp1d6OryZEBPnO2n87gMG.jpg"
   },
   {
-    "title": "Hope (2026)",
-    "location": "Los refuerzos se han desviado para combatir los incendios forestales y se han cortado todas las comunicaciones. El jefe del puesto policial de Hope, Bum-seok, y la agente Sung-ae luchan por defender u...",
+    "title": "ประเสริฐ (2026)",
+    "location": "",
     "author": "TMDB",
-    "url_img": "https://image.tmdb.org/t/p/original/qqHFLg90IUSoTmSMpKOOW5RyqN3.jpg"
+    "url_img": "https://image.tmdb.org/t/p/original/3xuYPJ9y8lYc7W0J5x5Np1rCrmM.jpg"
+  },
+  {
+    "title": "Proyecto Salvación (2026)",
+    "location": "El profesor de ciencias Ryland Grace se despierta en una nave espacial a años luz de casa sin recordar quién es ni cómo ha llegado hasta allí. A medida que recupera la memoria, empieza a descubrir su ...",
+    "author": "TMDB",
+    "url_img": "https://image.tmdb.org/t/p/original/2I1OFQJ0L9T0dpU6FobKFWV2PxX.jpg"
   },
   {
     "title": "Watch What Happens Live with Andy Cohen (2009)",
@@ -174,9 +174,9 @@
     "url_img": "https://image.tmdb.org/t/p/original/vuajwjep1FxphPhMEWKv4bfrCnf.jpg"
   },
   {
-    "title": "Gente de barrio (1985)",
-    "location": "Cuenta la vida doméstica y profesional de los habitantes de la ciudad ficticia de Walford, situada en el East End londinense. A lo largo de sus 32 temporadas ha ganado 268 premios y aun sigue en anten...",
+    "title": "라디오스타 (2007)",
+    "location": "",
     "author": "TMDB",
-    "url_img": "https://image.tmdb.org/t/p/original/2jzrUm0vGW2TqJPds1PfZVRYrh7.jpg"
+    "url_img": "https://image.tmdb.org/t/p/original/kCd0rmnNwCd3sgupO9DqSi9aHa0.jpg"
   }
 ]

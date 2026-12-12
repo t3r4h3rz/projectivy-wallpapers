@@ -9,13 +9,13 @@
     "title": "Vengadores: Doomsday (2026)",
     "location": "Los héroes más queridos de tres universos distintos son abocados a una colisión catastrófica donde tendrán que hacer frente a la mayor amenaza a su existencia hasta la fecha.",
     "author": "TMDB",
-    "url_img": "https://image.tmdb.org/t/p/original/tXNt66khUBZcusc22INKCeGRr4l.jpg"
+    "url_img": "https://image.tmdb.org/t/p/original/vEfc6KRianTgAw66NXxNtHX0zap.jpg"
   },
   {
     "title": "Clayface (2026)",
     "location": "El meteórico ascenso de Matt Hagen, desde chico de la calle en Gotham hasta promesa de Hollywood, se ve trágicamente truncado cuando las acciones de un jefe del crimen local lo dejan horriblemente des...",
     "author": "TMDB",
-    "url_img": "https://image.tmdb.org/t/p/original/f1TVhqJJdxMvUsUDuKHS0ekgYkk.jpg"
+    "url_img": "https://image.tmdb.org/t/p/original/egKlexikp6Gty2xgd7TacPnS3oF.jpg"
   },
   {
     "title": "Spider-Man: Brand New Day (2026)",
@@ -36,16 +36,16 @@
     "url_img": "https://image.tmdb.org/t/p/original/uCWVDfnITA1vemQ3WlPAafg4F5n.jpg"
   },
   {
-    "title": "En busca del saco mágico (2026)",
-    "location": "Cuando una elfa rebelde y con sed de venganza roba el icónico saco rojo de Papá Noel, la Navidad se ve amenazada. Con la noche más importante del año a la vuelta de la esquina, Papá Noel recluta a un ...",
-    "author": "TMDB",
-    "url_img": "https://image.tmdb.org/t/p/original/7SGz2lSS2JC2vIsoyfjX9ubYntD.jpg"
-  },
-  {
     "title": "Dune: Parte tres (2026)",
     "location": "Como emperador, Paul Atreides se enfrenta a las consecuencias de su ascenso al poder, mientras conspiraciones políticas y una guerra santa que abarca toda la galaxia amenazan el futuro que solo él pue...",
     "author": "TMDB",
     "url_img": "https://image.tmdb.org/t/p/original/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg"
+  },
+  {
+    "title": "En busca del saco mágico (2026)",
+    "location": "Cuando una elfa rebelde y con sed de venganza roba el icónico saco rojo de Papá Noel, la Navidad se ve amenazada. Con la noche más importante del año a la vuelta de la esquina, Papá Noel recluta a un ...",
+    "author": "TMDB",
+    "url_img": "https://image.tmdb.org/t/p/original/7SGz2lSS2JC2vIsoyfjX9ubYntD.jpg"
   },
   {
     "title": "Cómo robar un banco (2026)",
@@ -66,12 +66,6 @@
     "url_img": "https://image.tmdb.org/t/p/original/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg"
   },
   {
-    "title": "The Gallerist (2026)",
-    "location": "Una galerista desesperada por triunfar hace pasar un cadáver por arte y convierte su exposición en una arriesgada apuesta por la fama.",
-    "author": "TMDB",
-    "url_img": "https://image.tmdb.org/t/p/original/wGhCtIvzi9GSV6v2WymX7GQfxuT.jpg"
-  },
-  {
     "title": "Dune: Parte dos (2024)",
     "location": "Sigue el viaje mítico de Paul Atreides mientras se une a Chani y los Fremen en una guerra de venganza contra los conspiradores que destruyeron a su familia. Al enfrentarse a una elección entre el amor...",
     "author": "TMDB",
@@ -82,6 +76,12 @@
     "location": "",
     "author": "TMDB",
     "url_img": "https://image.tmdb.org/t/p/original/3xuYPJ9y8lYc7W0J5x5Np1rCrmM.jpg"
+  },
+  {
+    "title": "The Gallerist (2026)",
+    "location": "Una galerista desesperada por triunfar hace pasar un cadáver por arte y convierte su exposición en una arriesgada apuesta por la fama.",
+    "author": "TMDB",
+    "url_img": "https://image.tmdb.org/t/p/original/wGhCtIvzi9GSV6v2WymX7GQfxuT.jpg"
   },
   {
     "title": "Proyecto Salvación (2026)",
@@ -96,34 +96,22 @@
     "url_img": "https://image.tmdb.org/t/p/original/hINekSpbcBxjnjGqmIm6I4bz2ab.jpg"
   },
   {
-    "title": "Los Simpson (1989)",
-    "location": "El día a día de una peculiar familia formada por Homer, Marge, Bart, Maggie y Lisa Simpson y otros divertidos personajes de la localidad norteamericana de Springfield. Homer, el padre, es un desastros...",
-    "author": "TMDB",
-    "url_img": "https://image.tmdb.org/t/p/original/ncQ8D4j8GSuL9CzncLEXnhHDxHy.jpg"
-  },
-  {
     "title": "Running Man (2010)",
     "location": "Running Man es un espectáculo de variedades de Corea del Sur transmitido desde el 11 de julio de 2010 hasta ahora a través de SBS. El programa forma parte de la formación de \"Good Sunday\". El programa...",
     "author": "TMDB",
     "url_img": "https://image.tmdb.org/t/p/original/wsHj4oHQJoe7DMYaqNFwVoyLiAh.jpg"
   },
   {
-    "title": "The Daily Show (1996)",
-    "location": "Presentado por el humorista Jon Stewart, es el formato de sátira política más popular de la televisión norteamericana. Ha estado en antena en Comedy Central desde 1996 y ha ganado 18 Primetime Emmys. ...",
+    "title": "Los Simpson (1989)",
+    "location": "El día a día de una peculiar familia formada por Homer, Marge, Bart, Maggie y Lisa Simpson y otros divertidos personajes de la localidad norteamericana de Springfield. Homer, el padre, es un desastros...",
     "author": "TMDB",
-    "url_img": "https://image.tmdb.org/t/p/original/qLMfcvdCcCGD2BNLH8b6ZCBuO7D.jpg"
+    "url_img": "https://image.tmdb.org/t/p/original/ncQ8D4j8GSuL9CzncLEXnhHDxHy.jpg"
   },
   {
     "title": "Doraemon, el gato cósmico (2005)",
     "location": "Doraemon es un gato robot cósmico que viene del futuro, es amigo de Novita, un niño muy despistado y algo torpe, al cual ayudara con sus grandiosos inventos futuristas los cuales saca de su bolsillo m...",
     "author": "TMDB",
     "url_img": "https://image.tmdb.org/t/p/original/c2oiRa7V3bQzof4wVGzLXtWJ5QU.jpg"
-  },
-  {
-    "title": "Late Night with Seth Meyers (2014)",
-    "location": "",
-    "author": "TMDB",
-    "url_img": "https://image.tmdb.org/t/p/original/dfX2UaHVE5c7kLBFbgmEZJuy4Ev.jpg"
   },
   {
     "title": "Binnelanders (2005)",
@@ -138,22 +126,16 @@
     "url_img": "https://image.tmdb.org/t/p/original/ksNrsIkIwFKpetIyiUA7kBSBKvC.jpg"
   },
   {
-    "title": "Coronation Street (1960)",
-    "location": "Esta serie británica sigue las vidas de los residentes de la ficticia calle Coronation, situada en el gran Manchester, y que está conformada principalmente por gente de clase obrera.",
-    "author": "TMDB",
-    "url_img": "https://image.tmdb.org/t/p/original/5APjn4LnV5wWk5DXq7ZewT6zzP1.jpg"
-  },
-  {
     "title": "Kamen Rider (1971)",
     "location": "Cada temporada de Kamen Rider presenta una historia diferente con personajes y tramas independientes, aunque todas siguen un esquema similar. El protagonista suele ser un motorista que por diversos me...",
     "author": "TMDB",
     "url_img": "https://image.tmdb.org/t/p/original/usLRh1bcbL0Q9X8zf6rL4OV1qrA.jpg"
   },
   {
-    "title": "Demain nous appartient (2017)",
-    "location": "",
+    "title": "Coronation Street (1960)",
+    "location": "Esta serie británica sigue las vidas de los residentes de la ficticia calle Coronation, situada en el gran Manchester, y que está conformada principalmente por gente de clase obrera.",
     "author": "TMDB",
-    "url_img": "https://image.tmdb.org/t/p/original/c6nAwZgiMobI3HrmZR78wpIjSnr.jpg"
+    "url_img": "https://image.tmdb.org/t/p/original/5APjn4LnV5wWk5DXq7ZewT6zzP1.jpg"
   },
   {
     "title": "Raw (1993)",
@@ -162,10 +144,22 @@
     "url_img": "https://image.tmdb.org/t/p/original/ykWWT8FAChBffNxcDzoJMCK9LBb.jpg"
   },
   {
-    "title": "Crónicas del Sol (2018)",
-    "location": "Tras 17 años de ausencia, Claire regresa a su ciudad natal en Montpellier con su hijo de 16 años, Théo. Ella huyó de su pasado y de sus padres después del suicidio de su hermana y vivió sola con su hi...",
+    "title": "Demain nous appartient (2017)",
+    "location": "",
     "author": "TMDB",
-    "url_img": "https://image.tmdb.org/t/p/original/aizbHLcKVWvJ7jxkflJzTu5Z8GE.jpg"
+    "url_img": "https://image.tmdb.org/t/p/original/c6nAwZgiMobI3HrmZR78wpIjSnr.jpg"
+  },
+  {
+    "title": "Hombres en una Misión (2015)",
+    "location": "Las celebridades masculinas juegan a la fantasía como estudiantes de secundaria, dan la bienvenida a estudiantes de transferencia estelar cada semana y participan en batallas de humor ingenioso y paya...",
+    "author": "TMDB",
+    "url_img": "https://image.tmdb.org/t/p/original/a8a8z4aJr40zYgRMfmSESppX2eO.jpg"
+  },
+  {
+    "title": "라디오스타 (2007)",
+    "location": "",
+    "author": "TMDB",
+    "url_img": "https://image.tmdb.org/t/p/original/kCd0rmnNwCd3sgupO9DqSi9aHa0.jpg"
   },
   {
     "title": "ちびまる子ちゃん (1990)",
@@ -174,9 +168,15 @@
     "url_img": "https://image.tmdb.org/t/p/original/vuajwjep1FxphPhMEWKv4bfrCnf.jpg"
   },
   {
-    "title": "라디오스타 (2007)",
-    "location": "",
+    "title": "Crónicas del Sol (2018)",
+    "location": "Tras 17 años de ausencia, Claire regresa a su ciudad natal en Montpellier con su hijo de 16 años, Théo. Ella huyó de su pasado y de sus padres después del suicidio de su hermana y vivió sola con su hi...",
     "author": "TMDB",
-    "url_img": "https://image.tmdb.org/t/p/original/kCd0rmnNwCd3sgupO9DqSi9aHa0.jpg"
+    "url_img": "https://image.tmdb.org/t/p/original/aizbHLcKVWvJ7jxkflJzTu5Z8GE.jpg"
+  },
+  {
+    "title": "Gente de barrio (1985)",
+    "location": "Cuenta la vida doméstica y profesional de los habitantes de la ciudad ficticia de Walford, situada en el East End londinense. A lo largo de sus 32 temporadas ha ganado 268 premios y aun sigue en anten...",
+    "author": "TMDB",
+    "url_img": "https://image.tmdb.org/t/p/original/2jzrUm0vGW2TqJPds1PfZVRYrh7.jpg"
   }
 ]

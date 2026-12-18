@@ -24,28 +24,28 @@
     "url_img": "https://image.tmdb.org/t/p/original/subj7knTn4DeS6KS7qI66EQKe9i.jpg"
   },
   {
-    "title": "Un mal día (2026)",
-    "location": "En esta comedia con Cameron Diaz, Joy, una madre soltera, lidia con uno de los peores y más locos días de su vida e intenta cumplir una pequeña promesa que le hizo a su hija.",
-    "author": "TMDB",
-    "url_img": "https://image.tmdb.org/t/p/original/rjZyftXMGmrMMxvbULQpacqhkSi.jpg"
-  },
-  {
     "title": "En nombre de otro (2026)",
     "location": "En la mañana de Nochebuena, un hombre entra en una comisaría y confiesa haber matado a dos personas... o tres. Pero detrás de su confesión se esconde una pregunta más difícil de contestar: por qué ha ...",
     "author": "TMDB",
     "url_img": "https://image.tmdb.org/t/p/original/o8lwVSOsDpSrnxPi3C10lx1bPj3.jpg"
   },
   {
-    "title": "Clayface (2026)",
-    "location": "El meteórico ascenso de Matt Hagen, desde chico de la calle en Gotham hasta promesa de Hollywood, se ve trágicamente truncado cuando las acciones de un jefe del crimen local lo dejan horriblemente des...",
+    "title": "Un mal día (2026)",
+    "location": "En esta comedia con Cameron Diaz, Joy, una madre soltera, lidia con uno de los peores y más locos días de su vida e intenta cumplir una pequeña promesa que le hizo a su hija.",
     "author": "TMDB",
-    "url_img": "https://image.tmdb.org/t/p/original/egKlexikp6Gty2xgd7TacPnS3oF.jpg"
+    "url_img": "https://image.tmdb.org/t/p/original/rjZyftXMGmrMMxvbULQpacqhkSi.jpg"
   },
   {
     "title": "Los juegos del hambre: Amanecer en la cosecha (2026)",
     "location": "Explora Panem 24 años antes de la saga de Katniss, comenzando en la mañana de la cosecha de los 50º Juegos del Hambre, donde participa un joven Haymitch Abernathy.",
     "author": "TMDB",
     "url_img": "https://image.tmdb.org/t/p/original/vezToHmUsQApQKHChwz8E9LBfEA.jpg"
+  },
+  {
+    "title": "Clayface (2026)",
+    "location": "El meteórico ascenso de Matt Hagen, desde chico de la calle en Gotham hasta promesa de Hollywood, se ve trágicamente truncado cuando las acciones de un jefe del crimen local lo dejan horriblemente des...",
+    "author": "TMDB",
+    "url_img": "https://image.tmdb.org/t/p/original/egKlexikp6Gty2xgd7TacPnS3oF.jpg"
   },
   {
     "title": "Dune: Parte dos (2024)",
@@ -72,22 +72,22 @@
     "url_img": "https://image.tmdb.org/t/p/original/1lnnjBCRLZzKRhQipK5zm61YkPe.jpg"
   },
   {
-    "title": "2 Aile Arasında (2026)",
-    "location": "",
-    "author": "TMDB",
-    "url_img": "https://image.tmdb.org/t/p/original/5WKLqciaXe14emAGZR8WESRQIr7.jpg"
-  },
-  {
     "title": "Wildwood: El Bosque Salvaje (2026)",
     "location": "Prue y su compañero de clase Curtis se ven arrastrados a un bosque mágico poblado por criaturas encantadas, aliados leales y adversarios formidables, mientras emprenden una misión desesperada para res...",
     "author": "TMDB",
     "url_img": "https://image.tmdb.org/t/p/original/cf7cL3raEGYTGa3qT8LOas7QWgN.jpg"
   },
   {
-    "title": "Cómo robar un banco (2026)",
-    "location": "Un hombre desesperado planea un elaborado atraco contra el corrupto sistema financiero que arruinó su vida, con un grupo que documenta sus actos en redes sociales.",
+    "title": "2 Aile Arasında (2026)",
+    "location": "",
     "author": "TMDB",
-    "url_img": "https://image.tmdb.org/t/p/original/u8pxIGImNTfTFscsBuAxru7HMSF.jpg"
+    "url_img": "https://image.tmdb.org/t/p/original/5WKLqciaXe14emAGZR8WESRQIr7.jpg"
+  },
+  {
+    "title": "En busca del saco mágico (2026)",
+    "location": "Cuando una elfa rebelde y con sed de venganza roba el icónico saco rojo de Papá Noel, la Navidad se ve amenazada. Con la noche más importante del año a la vuelta de la esquina, Papá Noel recluta a un ...",
+    "author": "TMDB",
+    "url_img": "https://image.tmdb.org/t/p/original/7SGz2lSS2JC2vIsoyfjX9ubYntD.jpg"
   },
   {
     "title": "Eşref Tek (2026)",
@@ -138,16 +138,16 @@
     "url_img": "https://image.tmdb.org/t/p/original/ksNrsIkIwFKpetIyiUA7kBSBKvC.jpg"
   },
   {
-    "title": "Late Night with Seth Meyers (2014)",
-    "location": "",
-    "author": "TMDB",
-    "url_img": "https://image.tmdb.org/t/p/original/dfX2UaHVE5c7kLBFbgmEZJuy4Ev.jpg"
-  },
-  {
     "title": "Coronation Street (1960)",
     "location": "Esta serie británica sigue las vidas de los residentes de la ficticia calle Coronation, situada en el gran Manchester, y que está conformada principalmente por gente de clase obrera.",
     "author": "TMDB",
     "url_img": "https://image.tmdb.org/t/p/original/5APjn4LnV5wWk5DXq7ZewT6zzP1.jpg"
+  },
+  {
+    "title": "Late Night with Seth Meyers (2014)",
+    "location": "",
+    "author": "TMDB",
+    "url_img": "https://image.tmdb.org/t/p/original/dfX2UaHVE5c7kLBFbgmEZJuy4Ev.jpg"
   },
   {
     "title": "Raw (1993)",
@@ -156,10 +156,10 @@
     "url_img": "https://image.tmdb.org/t/p/original/ykWWT8FAChBffNxcDzoJMCK9LBb.jpg"
   },
   {
-    "title": "라디오스타 (2007)",
+    "title": "Demain nous appartient (2017)",
     "location": "",
     "author": "TMDB",
-    "url_img": "https://image.tmdb.org/t/p/original/kCd0rmnNwCd3sgupO9DqSi9aHa0.jpg"
+    "url_img": "https://image.tmdb.org/t/p/original/c6nAwZgiMobI3HrmZR78wpIjSnr.jpg"
   },
   {
     "title": "Gente de barrio (1985)",
@@ -168,10 +168,10 @@
     "url_img": "https://image.tmdb.org/t/p/original/2jzrUm0vGW2TqJPds1PfZVRYrh7.jpg"
   },
   {
-    "title": "Demain nous appartient (2017)",
+    "title": "라디오스타 (2007)",
     "location": "",
     "author": "TMDB",
-    "url_img": "https://image.tmdb.org/t/p/original/c6nAwZgiMobI3HrmZR78wpIjSnr.jpg"
+    "url_img": "https://image.tmdb.org/t/p/original/kCd0rmnNwCd3sgupO9DqSi9aHa0.jpg"
   },
   {
     "title": "Hombres en una Misión (2015)",

@@ -27,7 +27,7 @@
     "title": "En nombre de otro (2026)",
     "location": "En la mañana de Nochebuena, un hombre entra en una comisaría y confiesa haber matado a dos personas... o tres. Pero detrás de su confesión se esconde una pregunta más difícil de contestar: por qué ha ...",
     "author": "TMDB",
-    "url_img": "https://image.tmdb.org/t/p/original/o8lwVSOsDpSrnxPi3C10lx1bPj3.jpg"
+    "url_img": "https://image.tmdb.org/t/p/original/9qAQeiTQo8EwG7kVEZEtzThUKw9.jpg"
   },
   {
     "title": "Un mal día (2026)",
@@ -36,16 +36,16 @@
     "url_img": "https://image.tmdb.org/t/p/original/rjZyftXMGmrMMxvbULQpacqhkSi.jpg"
   },
   {
-    "title": "Los juegos del hambre: Amanecer en la cosecha (2026)",
-    "location": "Explora Panem 24 años antes de la saga de Katniss, comenzando en la mañana de la cosecha de los 50º Juegos del Hambre, donde participa un joven Haymitch Abernathy.",
-    "author": "TMDB",
-    "url_img": "https://image.tmdb.org/t/p/original/vezToHmUsQApQKHChwz8E9LBfEA.jpg"
-  },
-  {
     "title": "Clayface (2026)",
     "location": "El meteórico ascenso de Matt Hagen, desde chico de la calle en Gotham hasta promesa de Hollywood, se ve trágicamente truncado cuando las acciones de un jefe del crimen local lo dejan horriblemente des...",
     "author": "TMDB",
     "url_img": "https://image.tmdb.org/t/p/original/egKlexikp6Gty2xgd7TacPnS3oF.jpg"
+  },
+  {
+    "title": "Los juegos del hambre: Amanecer en la cosecha (2026)",
+    "location": "Explora Panem 24 años antes de la saga de Katniss, comenzando en la mañana de la cosecha de los 50º Juegos del Hambre, donde participa un joven Haymitch Abernathy.",
+    "author": "TMDB",
+    "url_img": "https://image.tmdb.org/t/p/original/vezToHmUsQApQKHChwz8E9LBfEA.jpg"
   },
   {
     "title": "Dune: Parte dos (2024)",
@@ -66,16 +66,16 @@
     "url_img": "https://image.tmdb.org/t/p/original/fAccm71iLrz8MTZ5ite2hgWV7I4.jpg"
   },
   {
-    "title": "Ray Gunn (2026)",
-    "location": "Las aventuras de Raymond Gunn, el último detective humano, en un mundo futurista habitado por igual por humanos y alienígenas.",
-    "author": "TMDB",
-    "url_img": "https://image.tmdb.org/t/p/original/hhBoWDKmq9u8V2qi0Rtm3XGiydn.jpg"
-  },
-  {
     "title": "Yo soy Rocky (2026)",
     "location": "La electrizante historia real de un actor desconocido con la convicción inquebrantable de que no solo estaba destinado a escribir *Rocky*, sino a ser Rocky Balboa. Tras recibir negativas constantes, S...",
     "author": "TMDB",
     "url_img": "https://image.tmdb.org/t/p/original/1lnnjBCRLZzKRhQipK5zm61YkPe.jpg"
+  },
+  {
+    "title": "Ray Gunn (2026)",
+    "location": "Las aventuras de Raymond Gunn, el último detective humano, en un mundo futurista habitado por igual por humanos y alienígenas.",
+    "author": "TMDB",
+    "url_img": "https://image.tmdb.org/t/p/original/hhBoWDKmq9u8V2qi0Rtm3XGiydn.jpg"
   },
   {
     "title": "Wildwood: El Bosque Salvaje (2026)",
@@ -144,12 +144,6 @@
     "url_img": "https://image.tmdb.org/t/p/original/5APjn4LnV5wWk5DXq7ZewT6zzP1.jpg"
   },
   {
-    "title": "Late Night with Seth Meyers (2014)",
-    "location": "",
-    "author": "TMDB",
-    "url_img": "https://image.tmdb.org/t/p/original/dfX2UaHVE5c7kLBFbgmEZJuy4Ev.jpg"
-  },
-  {
     "title": "Raw (1993)",
     "location": "",
     "author": "TMDB",
@@ -178,5 +172,11 @@
     "location": "Las celebridades masculinas juegan a la fantasía como estudiantes de secundaria, dan la bienvenida a estudiantes de transferencia estelar cada semana y participan en batallas de humor ingenioso y paya...",
     "author": "TMDB",
     "url_img": "https://image.tmdb.org/t/p/original/a8a8z4aJr40zYgRMfmSESppX2eO.jpg"
+  },
+  {
+    "title": "Crónicas del Sol (2018)",
+    "location": "Tras 17 años de ausencia, Claire regresa a su ciudad natal en Montpellier con su hijo de 16 años, Théo. Ella huyó de su pasado y de sus padres después del suicidio de su hermana y vivió sola con su hi...",
+    "author": "TMDB",
+    "url_img": "https://image.tmdb.org/t/p/original/aizbHLcKVWvJ7jxkflJzTu5Z8GE.jpg"
   }
 ]

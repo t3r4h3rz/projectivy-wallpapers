@@ -36,16 +36,16 @@
     "url_img": "https://image.tmdb.org/t/p/original/un5fEbM3dDqe4V5i0z7VjKX6kmA.jpg"
   },
   {
-    "title": "Los juegos del hambre: Amanecer en la cosecha (2026)",
-    "location": "Explora Panem 24 años antes de la saga de Katniss, comenzando en la mañana de la cosecha de los 50º Juegos del Hambre, donde participa un joven Haymitch Abernathy.",
-    "author": "TMDB",
-    "url_img": "https://image.tmdb.org/t/p/original/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg"
-  },
-  {
     "title": "Dune: Parte dos (2024)",
     "location": "Sigue el viaje mítico de Paul Atreides mientras se une a Chani y los Fremen en una guerra de venganza contra los conspiradores que destruyeron a su familia. Al enfrentarse a una elección entre el amor...",
     "author": "TMDB",
     "url_img": "https://image.tmdb.org/t/p/original/24Ov8wnusgnzXwjV1eDm0Lzo5da.jpg"
+  },
+  {
+    "title": "Los juegos del hambre: Amanecer en la cosecha (2026)",
+    "location": "Explora Panem 24 años antes de la saga de Katniss, comenzando en la mañana de la cosecha de los 50º Juegos del Hambre, donde participa un joven Haymitch Abernathy.",
+    "author": "TMDB",
+    "url_img": "https://image.tmdb.org/t/p/original/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg"
   },
   {
     "title": "Dune (2021)",
@@ -78,10 +78,10 @@
     "url_img": "https://image.tmdb.org/t/p/original/1lnnjBCRLZzKRhQipK5zm61YkPe.jpg"
   },
   {
-    "title": "Batman: Knightfall Part 2: Knightquest (2026)",
-    "location": "Batman queda destrozado tras enfrentarse al malvado genio Bane. Con un Bruce Wayne paralizado de cintura para abajo e incapaz de seguir siendo Batman, hay que elegir a un nuevo sucesor para defender G...",
+    "title": "El gato con sombrero (2026)",
+    "location": "Un astuto gato lleva el caos con sus travesuras a la vida de un par de hermanos que lidian con su mudanza a una nueva ciudad.",
     "author": "TMDB",
-    "url_img": "https://image.tmdb.org/t/p/original/3yyo3GsKNYKoQ0MHYZGjsLTZyur.jpg"
+    "url_img": "https://image.tmdb.org/t/p/original/9QkFzfMS35nj21MMzqmLkfQq55a.jpg"
   },
   {
     "title": "Paper Tiger. Negocios de familia (2026)",
@@ -100,12 +100,6 @@
     "location": "Running Man es un espectáculo de variedades de Corea del Sur transmitido desde el 11 de julio de 2010 hasta ahora a través de SBS. El programa forma parte de la formación de \"Good Sunday\". El programa...",
     "author": "TMDB",
     "url_img": "https://image.tmdb.org/t/p/original/wsHj4oHQJoe7DMYaqNFwVoyLiAh.jpg"
-  },
-  {
-    "title": "Watch What Happens Live with Andy Cohen (2009)",
-    "location": "",
-    "author": "TMDB",
-    "url_img": "https://image.tmdb.org/t/p/original/hINekSpbcBxjnjGqmIm6I4bz2ab.jpg"
   },
   {
     "title": "Goede Tijden, Slechte Tijden (1990)",
@@ -178,5 +172,11 @@
     "location": "Aquí empieza todo nos traslada hasta el prestigioso instituto gastronómico Auguste Armand, en la Camarga francesa. Allí, los alumnos del instituto, los profesores y el personal deberán hacer frente a ...",
     "author": "TMDB",
     "url_img": "https://image.tmdb.org/t/p/original/vgeDRVpSUa4Hvovg4C6dgm4dfUW.jpg"
+  },
+  {
+    "title": "라디오스타 (2007)",
+    "location": "“Radio Star” es un programa de entrevistas musicales surcoreano donde los invitados y los presentadores hablan abierta e íntimamente sobre sus vidas, su pasado y su trabajo. Forma parte del bloque de ...",
+    "author": "TMDB",
+    "url_img": "https://image.tmdb.org/t/p/original/kCd0rmnNwCd3sgupO9DqSi9aHa0.jpg"
   }
 ]

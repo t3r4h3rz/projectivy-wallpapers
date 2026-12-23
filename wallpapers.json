@@ -18,12 +18,6 @@
     "url_img": "https://image.tmdb.org/t/p/original/subj7knTn4DeS6KS7qI66EQKe9i.jpg"
   },
   {
-    "title": "Recep İvedik 8 - Bölüm 1: Veresiye (2026)",
-    "location": "",
-    "author": "TMDB",
-    "url_img": "https://image.tmdb.org/t/p/original/6IY6Ok90VrBR4Xnr9DIeCeeCYP2.jpg"
-  },
-  {
     "title": "En nombre de otro (2026)",
     "location": "En la mañana de Nochebuena, un hombre entra en una comisaría y confiesa haber matado a dos personas... o tres. Pero detrás de su confesión se esconde una pregunta más difícil de contestar: por qué ha ...",
     "author": "TMDB",
@@ -34,6 +28,12 @@
     "location": "En la retrofuturista ciudad de Metropia, el detective privado Raymond Gunn se ve envuelto en un caso de alienígenas, asesinatos y una estrella del pop llamada Venus Nova.",
     "author": "TMDB",
     "url_img": "https://image.tmdb.org/t/p/original/un5fEbM3dDqe4V5i0z7VjKX6kmA.jpg"
+  },
+  {
+    "title": "Recep İvedik 8 - Bölüm 1: Veresiye (2026)",
+    "location": "",
+    "author": "TMDB",
+    "url_img": "https://image.tmdb.org/t/p/original/6IY6Ok90VrBR4Xnr9DIeCeeCYP2.jpg"
   },
   {
     "title": "Dune: Parte dos (2024)",
@@ -60,16 +60,16 @@
     "url_img": "https://image.tmdb.org/t/p/original/prbMZ3DPf8taS6JYQd6igPnm2mA.jpg"
   },
   {
-    "title": "Clayface (2026)",
-    "location": "El meteórico ascenso de Matt Hagen, desde chico de la calle en Gotham hasta promesa de Hollywood, se ve trágicamente truncado cuando las acciones de un jefe del crimen local lo dejan horriblemente des...",
-    "author": "TMDB",
-    "url_img": "https://image.tmdb.org/t/p/original/egKlexikp6Gty2xgd7TacPnS3oF.jpg"
-  },
-  {
     "title": "Yo soy Rocky (2026)",
     "location": "La electrizante historia real de un actor desconocido con la convicción inquebrantable de que no solo estaba destinado a escribir *Rocky*, sino a ser Rocky Balboa. Tras recibir negativas constantes, S...",
     "author": "TMDB",
     "url_img": "https://image.tmdb.org/t/p/original/1lnnjBCRLZzKRhQipK5zm61YkPe.jpg"
+  },
+  {
+    "title": "Clayface (2026)",
+    "location": "El meteórico ascenso de Matt Hagen, desde chico de la calle en Gotham hasta promesa de Hollywood, se ve trágicamente truncado cuando las acciones de un jefe del crimen local lo dejan horriblemente des...",
+    "author": "TMDB",
+    "url_img": "https://image.tmdb.org/t/p/original/egKlexikp6Gty2xgd7TacPnS3oF.jpg"
   },
   {
     "title": "Un mal día (2026)",
@@ -150,6 +150,12 @@
     "url_img": "https://image.tmdb.org/t/p/original/2jzrUm0vGW2TqJPds1PfZVRYrh7.jpg"
   },
   {
+    "title": "Solo asesinatos en el edificio (2021)",
+    "location": "Tres extraños que comparten la obsesión por los crímenes reales y de repente se ven envueltos en uno al investigar la misteriosa muerte de un vecino en su edificio de Nueva York.",
+    "author": "TMDB",
+    "url_img": "https://image.tmdb.org/t/p/original/5GLTnUnyGVA2jGFFG9VcWRQGlM8.jpg"
+  },
+  {
     "title": "Crónicas del Sol (2018)",
     "location": "Tras 17 años de ausencia, Claire regresa a su ciudad natal en Montpellier con su hijo de 16 años, Théo. Ella huyó de su pasado y de sus padres después del suicidio de su hermana y vivió sola con su hi...",
     "author": "TMDB",
@@ -160,12 +166,6 @@
     "location": "",
     "author": "TMDB",
     "url_img": "https://image.tmdb.org/t/p/original/ykWWT8FAChBffNxcDzoJMCK9LBb.jpg"
-  },
-  {
-    "title": "Solo asesinatos en el edificio (2021)",
-    "location": "Tres extraños que comparten la obsesión por los crímenes reales y de repente se ven envueltos en uno al investigar la misteriosa muerte de un vecino en su edificio de Nueva York.",
-    "author": "TMDB",
-    "url_img": "https://image.tmdb.org/t/p/original/5GLTnUnyGVA2jGFFG9VcWRQGlM8.jpg"
   },
   {
     "title": "Aquí todo empieza (2020)",

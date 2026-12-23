@@ -31,7 +31,7 @@
   },
   {
     "title": "Ray Gunn (2026)",
-    "location": "Las aventuras de Raymond Gunn, el último detective humano, en un mundo futurista habitado por igual por humanos y alienígenas.",
+    "location": "En la retrofuturista ciudad de Metropia, el detective privado Raymond Gunn se ve envuelto en un caso de alienígenas, asesinatos y una estrella del pop llamada Venus Nova.",
     "author": "TMDB",
     "url_img": "https://image.tmdb.org/t/p/original/un5fEbM3dDqe4V5i0z7VjKX6kmA.jpg"
   },
@@ -105,7 +105,7 @@
     "title": "Goede Tijden, Slechte Tijden (1990)",
     "location": "",
     "author": "TMDB",
-    "url_img": "https://image.tmdb.org/t/p/original/ksNrsIkIwFKpetIyiUA7kBSBKvC.jpg"
+    "url_img": "https://image.tmdb.org/t/p/original/zODSh29kHeo4CFzD2JWqlVmYU3K.jpg"
   },
   {
     "title": "Doraemon, el gato cósmico (2005)",
@@ -144,12 +144,6 @@
     "url_img": "https://image.tmdb.org/t/p/original/5APjn4LnV5wWk5DXq7ZewT6zzP1.jpg"
   },
   {
-    "title": "Raw (1993)",
-    "location": "",
-    "author": "TMDB",
-    "url_img": "https://image.tmdb.org/t/p/original/ykWWT8FAChBffNxcDzoJMCK9LBb.jpg"
-  },
-  {
     "title": "Gente de barrio (1985)",
     "location": "Cuenta la vida doméstica y profesional de los habitantes de la ciudad ficticia de Walford, situada en el East End londinense. A lo largo de sus 32 temporadas ha ganado 268 premios y aun sigue en anten...",
     "author": "TMDB",
@@ -160,6 +154,12 @@
     "location": "Tras 17 años de ausencia, Claire regresa a su ciudad natal en Montpellier con su hijo de 16 años, Théo. Ella huyó de su pasado y de sus padres después del suicidio de su hermana y vivió sola con su hi...",
     "author": "TMDB",
     "url_img": "https://image.tmdb.org/t/p/original/aizbHLcKVWvJ7jxkflJzTu5Z8GE.jpg"
+  },
+  {
+    "title": "Raw (1993)",
+    "location": "",
+    "author": "TMDB",
+    "url_img": "https://image.tmdb.org/t/p/original/ykWWT8FAChBffNxcDzoJMCK9LBb.jpg"
   },
   {
     "title": "Solo asesinatos en el edificio (2021)",

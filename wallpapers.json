@@ -18,16 +18,16 @@
     "url_img": "https://image.tmdb.org/t/p/original/subj7knTn4DeS6KS7qI66EQKe9i.jpg"
   },
   {
-    "title": "En nombre de otro (2026)",
-    "location": "En la mañana de Nochebuena, un hombre entra en una comisaría y confiesa haber matado a dos personas... o tres. Pero detrás de su confesión se esconde una pregunta más difícil de contestar: por qué ha ...",
-    "author": "TMDB",
-    "url_img": "https://image.tmdb.org/t/p/original/o8lwVSOsDpSrnxPi3C10lx1bPj3.jpg"
-  },
-  {
     "title": "Ray Gunn (2026)",
     "location": "En la retrofuturista ciudad de Metropia, el detective privado Raymond Gunn se ve envuelto en un caso de alienígenas, asesinatos y una estrella del pop llamada Venus Nova.",
     "author": "TMDB",
     "url_img": "https://image.tmdb.org/t/p/original/un5fEbM3dDqe4V5i0z7VjKX6kmA.jpg"
+  },
+  {
+    "title": "En nombre de otro (2026)",
+    "location": "En la mañana de Nochebuena, un hombre entra en una comisaría y confiesa haber matado a dos personas... o tres. Pero detrás de su confesión se esconde una pregunta más difícil de contestar: por qué ha ...",
+    "author": "TMDB",
+    "url_img": "https://image.tmdb.org/t/p/original/o8lwVSOsDpSrnxPi3C10lx1bPj3.jpg"
   },
   {
     "title": "Recep İvedik 8 - Bölüm 1: Veresiye (2026)",
@@ -78,16 +78,16 @@
     "url_img": "https://image.tmdb.org/t/p/original/9QkFzfMS35nj21MMzqmLkfQq55a.jpg"
   },
   {
-    "title": "Yo soy Rocky (2026)",
-    "location": "La electrizante historia real de un actor desconocido con la convicción inquebrantable de que no solo estaba destinado a escribir *Rocky*, sino a ser Rocky Balboa. Tras recibir negativas constantes, S...",
+    "title": "Jumanji: Mundo abierto (2026)",
+    "location": "Nuestros héroes ya han logrado escapar de las peligrosas selvas de Jumanji, pero esta vez Jumanji se libera de su consola y desata el caos en nuestro mundo.",
     "author": "TMDB",
-    "url_img": "https://image.tmdb.org/t/p/original/1lnnjBCRLZzKRhQipK5zm61YkPe.jpg"
+    "url_img": "https://image.tmdb.org/t/p/original/a8xudyesPoFALJ7l56MY27MJivu.jpg"
   },
   {
-    "title": "Proyecto Salvación (2026)",
-    "location": "El profesor de ciencias Ryland Grace se despierta en una nave espacial a años luz de casa sin recordar quién es ni cómo ha llegado hasta allí. A medida que recupera la memoria, empieza a descubrir su ...",
+    "title": "La venganza (2026)",
+    "location": "Una esposa une fuerzas con la examante de su marido, y la venganza de ambas se convierte en un viaje caótico pero entrañable hacia la amistad y la aceptación de una misma.",
     "author": "TMDB",
-    "url_img": "https://image.tmdb.org/t/p/original/x8b8YeTtLk7uLgUQmxJzpwEU2Ux.jpg"
+    "url_img": "https://image.tmdb.org/t/p/original/9yYJleNiTZYsdFkHh9pV1EK3DhO.jpg"
   },
   {
     "title": "Eşref Tek (2026)",
@@ -138,6 +138,12 @@
     "url_img": "https://image.tmdb.org/t/p/original/usLRh1bcbL0Q9X8zf6rL4OV1qrA.jpg"
   },
   {
+    "title": "Solo asesinatos en el edificio (2021)",
+    "location": "Tres extraños que comparten la obsesión por los crímenes reales y de repente se ven envueltos en uno al investigar la misteriosa muerte de un vecino en su edificio de Nueva York.",
+    "author": "TMDB",
+    "url_img": "https://image.tmdb.org/t/p/original/5GLTnUnyGVA2jGFFG9VcWRQGlM8.jpg"
+  },
+  {
     "title": "Coronation Street (1960)",
     "location": "Esta serie británica sigue las vidas de los residentes de la ficticia calle Coronation, situada en el gran Manchester, y que está conformada principalmente por gente de clase obrera.",
     "author": "TMDB",
@@ -150,10 +156,10 @@
     "url_img": "https://image.tmdb.org/t/p/original/vuajwjep1FxphPhMEWKv4bfrCnf.jpg"
   },
   {
-    "title": "Solo asesinatos en el edificio (2021)",
-    "location": "Tres extraños que comparten la obsesión por los crímenes reales y de repente se ven envueltos en uno al investigar la misteriosa muerte de un vecino en su edificio de Nueva York.",
+    "title": "Raw (1993)",
+    "location": "La innovadora serie de la WWE, con gran cantidad de Superstars, ofrece acción en directo, drama y una condición física inigualable todas las semanas.",
     "author": "TMDB",
-    "url_img": "https://image.tmdb.org/t/p/original/5GLTnUnyGVA2jGFFG9VcWRQGlM8.jpg"
+    "url_img": "https://image.tmdb.org/t/p/original/ykWWT8FAChBffNxcDzoJMCK9LBb.jpg"
   },
   {
     "title": "Gente de barrio (1985)",
@@ -162,21 +168,15 @@
     "url_img": "https://image.tmdb.org/t/p/original/2jzrUm0vGW2TqJPds1PfZVRYrh7.jpg"
   },
   {
-    "title": "Raw (1993)",
-    "location": "",
-    "author": "TMDB",
-    "url_img": "https://image.tmdb.org/t/p/original/ykWWT8FAChBffNxcDzoJMCK9LBb.jpg"
-  },
-  {
     "title": "Aquí todo empieza (2020)",
     "location": "Aquí empieza todo nos traslada hasta el prestigioso instituto gastronómico Auguste Armand, en la Camarga francesa. Allí, los alumnos del instituto, los profesores y el personal deberán hacer frente a ...",
     "author": "TMDB",
     "url_img": "https://image.tmdb.org/t/p/original/vgeDRVpSUa4Hvovg4C6dgm4dfUW.jpg"
   },
   {
-    "title": "Crónicas del Sol (2018)",
-    "location": "Tras 17 años de ausencia, Claire regresa a su ciudad natal en Montpellier con su hijo de 16 años, Théo. Ella huyó de su pasado y de sus padres después del suicidio de su hermana y vivió sola con su hi...",
+    "title": "Jeopardy! (1984)",
+    "location": "Jeopardy! es un concurso de televisión estadounidense creado por Merv Griffin. Es un concurso de conocimientos con preguntas sobre numerosos temas como historia, idiomas, literatura, cultura popular, ...",
     "author": "TMDB",
-    "url_img": "https://image.tmdb.org/t/p/original/aizbHLcKVWvJ7jxkflJzTu5Z8GE.jpg"
+    "url_img": "https://image.tmdb.org/t/p/original/55tcKzl0gZ0lR1q7TrVJm0h9lkT.jpg"
   }
 ]

@@ -42,6 +42,12 @@
     "url_img": "https://image.tmdb.org/t/p/original/6IY6Ok90VrBR4Xnr9DIeCeeCYP2.jpg"
   },
   {
+    "title": "किंग (2026)",
+    "location": "",
+    "author": "TMDB",
+    "url_img": "https://image.tmdb.org/t/p/original/tInyP783MTHruydmJMSo7mfag1U.jpg"
+  },
+  {
     "title": "La venganza (2026)",
     "location": "Una esposa une fuerzas con la examante de su marido, y la venganza de ambas se convierte en un viaje caótico pero entrañable hacia la amistad y la aceptación de una misma.",
     "author": "TMDB",
@@ -82,12 +88,6 @@
     "location": "Un astuto gato lleva el caos con sus travesuras a la vida de un par de hermanos que lidian con su mudanza a una nueva ciudad.",
     "author": "TMDB",
     "url_img": "https://image.tmdb.org/t/p/original/9QkFzfMS35nj21MMzqmLkfQq55a.jpg"
-  },
-  {
-    "title": "Jumanji: Mundo abierto (2026)",
-    "location": "Nuestros héroes ya han logrado escapar de las peligrosas selvas de Jumanji, pero esta vez Jumanji se libera de su consola y desata el caos en nuestro mundo.",
-    "author": "TMDB",
-    "url_img": "https://image.tmdb.org/t/p/original/a8xudyesPoFALJ7l56MY27MJivu.jpg"
   },
   {
     "title": "Eşref Tek (2026)",
@@ -156,16 +156,16 @@
     "url_img": "https://image.tmdb.org/t/p/original/5GLTnUnyGVA2jGFFG9VcWRQGlM8.jpg"
   },
   {
-    "title": "Raw (1993)",
-    "location": "La innovadora serie de la WWE, con gran cantidad de Superstars, ofrece acción en directo, drama y una condición física inigualable todas las semanas.",
-    "author": "TMDB",
-    "url_img": "https://image.tmdb.org/t/p/original/ykWWT8FAChBffNxcDzoJMCK9LBb.jpg"
-  },
-  {
     "title": "Gente de barrio (1985)",
     "location": "Cuenta la vida doméstica y profesional de los habitantes de la ciudad ficticia de Walford, situada en el East End londinense. A lo largo de sus 32 temporadas ha ganado 268 premios y aun sigue en anten...",
     "author": "TMDB",
     "url_img": "https://image.tmdb.org/t/p/original/2jzrUm0vGW2TqJPds1PfZVRYrh7.jpg"
+  },
+  {
+    "title": "Raw (1993)",
+    "location": "La innovadora serie de la WWE, con gran cantidad de Superstars, ofrece acción en directo, drama y una condición física inigualable todas las semanas.",
+    "author": "TMDB",
+    "url_img": "https://image.tmdb.org/t/p/original/ykWWT8FAChBffNxcDzoJMCK9LBb.jpg"
   },
   {
     "title": "Aquí todo empieza (2020)",

@@ -30,16 +30,22 @@
     "url_img": "https://image.tmdb.org/t/p/original/mvq0BxiAkkoYo1lLJ5rS6rssqll.jpg"
   },
   {
+    "title": "किंग (2026)",
+    "location": "",
+    "author": "TMDB",
+    "url_img": "https://image.tmdb.org/t/p/original/tInyP783MTHruydmJMSo7mfag1U.jpg"
+  },
+  {
     "title": "Ray Gunn (2026)",
     "location": "En la retrofuturista ciudad de Metropia, el detective privado Raymond Gunn se ve envuelto en un caso de alienígenas, asesinatos y una estrella del pop llamada Venus Nova.",
     "author": "TMDB",
     "url_img": "https://image.tmdb.org/t/p/original/16Ofd22lSAlOxnKPffIuJiUrBm.jpg"
   },
   {
-    "title": "किंग (2026)",
-    "location": "",
+    "title": "Soldado fantasma (2026)",
+    "location": "Henry Fitzgerald, un agente gubernamental que vive apartado de la sociedad en Wyoming, diseña nuevos sistemas para una agencia de investigación armamentística. Cuando una firma de gestión de inversion...",
     "author": "TMDB",
-    "url_img": "https://image.tmdb.org/t/p/original/tInyP783MTHruydmJMSo7mfag1U.jpg"
+    "url_img": "https://image.tmdb.org/t/p/original/i1RygkRl9rOc820zlgrb7lrprcH.jpg"
   },
   {
     "title": "En nombre de otro (2026)",
@@ -78,12 +84,6 @@
     "url_img": "https://image.tmdb.org/t/p/original/6IY6Ok90VrBR4Xnr9DIeCeeCYP2.jpg"
   },
   {
-    "title": "Ramayana: El Nacimiento de una Leyenda (2026)",
-    "location": "Una antigua epopeya sigue a un joven príncipe y a una princesa, cuyo matrimonio y posterior exilio marcan el comienzo de un viaje legendario. Su historia de amor, deber y destino prepara el terreno pa...",
-    "author": "TMDB",
-    "url_img": "https://image.tmdb.org/t/p/original/prbMZ3DPf8taS6JYQd6igPnm2mA.jpg"
-  },
-  {
     "title": "Proyecto Salvación (2026)",
     "location": "El profesor de ciencias Ryland Grace se despierta en una nave espacial a años luz de casa sin recordar quién es ni cómo ha llegado hasta allí. A medida que recupera la memoria, empieza a descubrir su ...",
     "author": "TMDB",
@@ -96,6 +96,12 @@
     "url_img": "https://image.tmdb.org/t/p/original/3P08tbT8Qhclaj5a2nxOyyNGrkU.jpg"
   },
   {
+    "title": "Harry Potter (2026)",
+    "location": "Harry Potter no tiene nada de especial, o al menos eso es lo que le dice su tía Petunia. Pero cuando llega una misteriosa carta de admisión en el Colegio Hogwarts de Magia y Hechicería se abre la puer...",
+    "author": "TMDB",
+    "url_img": "https://image.tmdb.org/t/p/original/wqN3ZqCQfVYuLFowJ0vBFijcpQH.jpg"
+  },
+  {
     "title": "Running Man (2010)",
     "location": "Running Man es un espectáculo de variedades de Corea del Sur transmitido desde el 11 de julio de 2010 hasta ahora a través de SBS. El programa forma parte de la formación de \"Good Sunday\". El programa...",
     "author": "TMDB",
@@ -106,12 +112,6 @@
     "location": "",
     "author": "TMDB",
     "url_img": "https://image.tmdb.org/t/p/original/zODSh29kHeo4CFzD2JWqlVmYU3K.jpg"
-  },
-  {
-    "title": "Doraemon, el gato cósmico (2005)",
-    "location": "Doraemon es un gato robot cósmico que viene del futuro, es amigo de Novita, un niño muy despistado y algo torpe, al cual ayudara con sus grandiosos inventos futuristas los cuales saca de su bolsillo m...",
-    "author": "TMDB",
-    "url_img": "https://image.tmdb.org/t/p/original/c2oiRa7V3bQzof4wVGzLXtWJ5QU.jpg"
   },
   {
     "title": "Demain nous appartient (2017)",
@@ -156,16 +156,16 @@
     "url_img": "https://image.tmdb.org/t/p/original/ykWWT8FAChBffNxcDzoJMCK9LBb.jpg"
   },
   {
-    "title": "Coronation Street (1960)",
-    "location": "Esta serie británica sigue las vidas de los residentes de la ficticia calle Coronation, situada en el gran Manchester, y que está conformada principalmente por gente de clase obrera.",
-    "author": "TMDB",
-    "url_img": "https://image.tmdb.org/t/p/original/5APjn4LnV5wWk5DXq7ZewT6zzP1.jpg"
-  },
-  {
     "title": "Dexter: Resurrección (2025)",
     "location": "Dexter Morgan despierta de un coma de diez semanas y, mientras comienza una dolorosa recuperación, se entera de que su hijo Harrison Morgan ha huido a Nueva York. Tanto el padre como el hijo se siente...",
     "author": "TMDB",
     "url_img": "https://image.tmdb.org/t/p/original/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg"
+  },
+  {
+    "title": "Coronation Street (1960)",
+    "location": "Esta serie británica sigue las vidas de los residentes de la ficticia calle Coronation, situada en el gran Manchester, y que está conformada principalmente por gente de clase obrera.",
+    "author": "TMDB",
+    "url_img": "https://image.tmdb.org/t/p/original/5APjn4LnV5wWk5DXq7ZewT6zzP1.jpg"
   },
   {
     "title": "Aquí todo empieza (2020)",

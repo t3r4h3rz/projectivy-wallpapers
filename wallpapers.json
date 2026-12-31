@@ -42,16 +42,16 @@
     "url_img": "https://image.tmdb.org/t/p/original/a8xudyesPoFALJ7l56MY27MJivu.jpg"
   },
   {
-    "title": "किंग (2026)",
-    "location": "",
-    "author": "TMDB",
-    "url_img": "https://image.tmdb.org/t/p/original/tInyP783MTHruydmJMSo7mfag1U.jpg"
-  },
-  {
     "title": "Soldado fantasma (2026)",
     "location": "Henry Fitzgerald, un agente gubernamental que vive apartado de la sociedad en Wyoming, diseña nuevos sistemas para una agencia de investigación armamentística. Cuando una firma de gestión de inversion...",
     "author": "TMDB",
     "url_img": "https://image.tmdb.org/t/p/original/3yBbNsYEvhpC5IFTOie4muljvsI.jpg"
+  },
+  {
+    "title": "किंग (2026)",
+    "location": "",
+    "author": "TMDB",
+    "url_img": "https://image.tmdb.org/t/p/original/tInyP783MTHruydmJMSo7mfag1U.jpg"
   },
   {
     "title": "Scrooge y los fantasmas de la Navidad (2026)",
@@ -105,7 +105,7 @@
     "title": "Harry Potter (2026)",
     "location": "Harry Potter no tiene nada de especial, o al menos eso es lo que le dice su tía Petunia. Pero cuando llega una misteriosa carta de admisión en el Colegio Hogwarts de Magia y Hechicería se abre la puer...",
     "author": "TMDB",
-    "url_img": "https://image.tmdb.org/t/p/original/wqN3ZqCQfVYuLFowJ0vBFijcpQH.jpg"
+    "url_img": "https://image.tmdb.org/t/p/original/d3f8x2dBuKu771enttzDMT5PyfE.jpg"
   },
   {
     "title": "Running Man (2010)",
@@ -120,10 +120,16 @@
     "url_img": "https://image.tmdb.org/t/p/original/usLRh1bcbL0Q9X8zf6rL4OV1qrA.jpg"
   },
   {
-    "title": "라디오스타 (2007)",
-    "location": "“Radio Star” es un programa de entrevistas musicales surcoreano donde los invitados y los presentadores hablan abierta e íntimamente sobre sus vidas, su pasado y su trabajo. Forma parte del bloque de ...",
+    "title": "Ley y orden: Unidad de Víctimas Especiales (1999)",
+    "location": "Una unidad especial de la policía de Nueva York se dedica a investigar delitos de carácter sexual: violaciones, pedofilia y malos tratos infantiles.",
     "author": "TMDB",
-    "url_img": "https://image.tmdb.org/t/p/original/kCd0rmnNwCd3sgupO9DqSi9aHa0.jpg"
+    "url_img": "https://image.tmdb.org/t/p/original/xhK9YCxNwnE0OB1SWvCY39heHQI.jpg"
+  },
+  {
+    "title": "Ley y orden (1990)",
+    "location": "Serie sobre la investigación de crímenes en la ciudad de Nueva York. Policías y jueces son los principales protagonistas.",
+    "author": "TMDB",
+    "url_img": "https://image.tmdb.org/t/p/original/hrfP9BQ4mOMZOa8nHbFJLSDHBLz.jpg"
   },
   {
     "title": "Solo asesinatos en el edificio (2021)",
@@ -142,6 +148,12 @@
     "location": "Puede ser una insignia de honor estar \"soltero\". “I Live Alone” es una serie de telerrealidad surcoreana de estilo documental que sigue a los miembros de un club autoformado llamado Rainbow, que está ...",
     "author": "TMDB",
     "url_img": "https://image.tmdb.org/t/p/original/sztoil0XfQ0cSHy4PXmYW6uAdfQ.jpg"
+  },
+  {
+    "title": "Anatomía de Grey (2005)",
+    "location": "La vida de Meredith Grey no es nada fácil. Intenta tomar las riendas de su vida, aunque su trabajo sea de esos que te hacen la vida imposible. Meredith es una cirujana interna de primer año en el Hosp...",
+    "author": "TMDB",
+    "url_img": "https://image.tmdb.org/t/p/original/A4NwkQXTXElE5iAsne5RpvS8R2Z.jpg"
   },
   {
     "title": "미운 우리 새끼 (2016)",
@@ -166,17 +178,5 @@
     "location": "Las celebridades masculinas juegan a la fantasía como estudiantes de secundaria, dan la bienvenida a estudiantes de transferencia estelar cada semana y participan en batallas de humor ingenioso y paya...",
     "author": "TMDB",
     "url_img": "https://image.tmdb.org/t/p/original/a8a8z4aJr40zYgRMfmSESppX2eO.jpg"
-  },
-  {
-    "title": "相棒 (2002)",
-    "location": "",
-    "author": "TMDB",
-    "url_img": "https://image.tmdb.org/t/p/original/xkRI8RfjnMTDn8d9otLYneMzsJx.jpg"
-  },
-  {
-    "title": "Watch What Happens Live with Andy Cohen (2009)",
-    "location": "",
-    "author": "TMDB",
-    "url_img": "https://image.tmdb.org/t/p/original/hINekSpbcBxjnjGqmIm6I4bz2ab.jpg"
   }
 ]

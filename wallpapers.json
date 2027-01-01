@@ -6,16 +6,16 @@
     "url_img": "https://image.tmdb.org/t/p/original/9N21RJNwDuYJP5M0Of3mN4xG3IA.jpg"
   },
   {
-    "title": "La venganza (2026)",
-    "location": "Una esposa une fuerzas con la examante de su marido, y la venganza de ambas se convierte en un viaje caótico pero entrañable hacia la amistad y la aceptación de una misma.",
-    "author": "TMDB",
-    "url_img": "https://image.tmdb.org/t/p/original/cKXBKO9H18tOB7L4WBnj29gH0tO.jpg"
-  },
-  {
     "title": "Dune: Parte tres (2026)",
     "location": "Como emperador, Paul Atreides se enfrenta a las consecuencias de su ascenso al poder, mientras conspiraciones políticas y una guerra santa que abarca toda la galaxia amenazan el futuro que solo él pue...",
     "author": "TMDB",
     "url_img": "https://image.tmdb.org/t/p/original/i5E9H7Ik0u61ylDDTbmUpTL3Yw.jpg"
+  },
+  {
+    "title": "La venganza (2026)",
+    "location": "Una esposa une fuerzas con la examante de su marido, y la venganza de ambas se convierte en un viaje caótico pero entrañable hacia la amistad y la aceptación de una misma.",
+    "author": "TMDB",
+    "url_img": "https://image.tmdb.org/t/p/original/cKXBKO9H18tOB7L4WBnj29gH0tO.jpg"
   },
   {
     "title": "Los juegos del hambre: Amanecer en la cosecha (2026)",
@@ -42,16 +42,16 @@
     "url_img": "https://image.tmdb.org/t/p/original/mvq0BxiAkkoYo1lLJ5rS6rssqll.jpg"
   },
   {
-    "title": "Soldado fantasma (2026)",
-    "location": "Henry Fitzgerald, un agente gubernamental que vive apartado de la sociedad en Wyoming, diseña nuevos sistemas para una agencia de investigación armamentística. Cuando una firma de gestión de inversion...",
-    "author": "TMDB",
-    "url_img": "https://image.tmdb.org/t/p/original/3yBbNsYEvhpC5IFTOie4muljvsI.jpg"
-  },
-  {
     "title": "किंग (2026)",
     "location": "",
     "author": "TMDB",
     "url_img": "https://image.tmdb.org/t/p/original/tInyP783MTHruydmJMSo7mfag1U.jpg"
+  },
+  {
+    "title": "Soldado fantasma (2026)",
+    "location": "Henry Fitzgerald, un agente gubernamental que vive apartado de la sociedad en Wyoming, diseña nuevos sistemas para una agencia de investigación armamentística. Cuando una firma de gestión de inversion...",
+    "author": "TMDB",
+    "url_img": "https://image.tmdb.org/t/p/original/3yBbNsYEvhpC5IFTOie4muljvsI.jpg"
   },
   {
     "title": "En nombre de otro (2026)",
@@ -102,16 +102,16 @@
     "url_img": "https://image.tmdb.org/t/p/original/wqN3ZqCQfVYuLFowJ0vBFijcpQH.jpg"
   },
   {
-    "title": "Kamen Rider (1971)",
-    "location": "Cada temporada de Kamen Rider presenta una historia diferente con personajes y tramas independientes, aunque todas siguen un esquema similar. El protagonista suele ser un motorista que por diversos me...",
-    "author": "TMDB",
-    "url_img": "https://image.tmdb.org/t/p/original/usLRh1bcbL0Q9X8zf6rL4OV1qrA.jpg"
-  },
-  {
     "title": "Running Man (2010)",
     "location": "Running Man es un espectáculo de variedades de Corea del Sur transmitido desde el 11 de julio de 2010 hasta ahora a través de SBS. El programa forma parte de la formación de \"Good Sunday\". El programa...",
     "author": "TMDB",
     "url_img": "https://image.tmdb.org/t/p/original/wsHj4oHQJoe7DMYaqNFwVoyLiAh.jpg"
+  },
+  {
+    "title": "Kamen Rider (1971)",
+    "location": "Cada temporada de Kamen Rider presenta una historia diferente con personajes y tramas independientes, aunque todas siguen un esquema similar. El protagonista suele ser un motorista que por diversos me...",
+    "author": "TMDB",
+    "url_img": "https://image.tmdb.org/t/p/original/usLRh1bcbL0Q9X8zf6rL4OV1qrA.jpg"
   },
   {
     "title": "Ley y orden: Unidad de Víctimas Especiales (1999)",
@@ -120,22 +120,16 @@
     "url_img": "https://image.tmdb.org/t/p/original/xhK9YCxNwnE0OB1SWvCY39heHQI.jpg"
   },
   {
-    "title": "Solo asesinatos en el edificio (2021)",
-    "location": "Tres extraños que comparten la obsesión por los crímenes reales y de repente se ven envueltos en uno al investigar la misteriosa muerte de un vecino en su edificio de Nueva York.",
-    "author": "TMDB",
-    "url_img": "https://image.tmdb.org/t/p/original/5GLTnUnyGVA2jGFFG9VcWRQGlM8.jpg"
-  },
-  {
-    "title": "라디오스타 (2007)",
-    "location": "“Radio Star” es un programa de entrevistas musicales surcoreano donde los invitados y los presentadores hablan abierta e íntimamente sobre sus vidas, su pasado y su trabajo. Forma parte del bloque de ...",
-    "author": "TMDB",
-    "url_img": "https://image.tmdb.org/t/p/original/kCd0rmnNwCd3sgupO9DqSi9aHa0.jpg"
-  },
-  {
     "title": "The Rookie (2018)",
     "location": "Comenzar de nuevo no es fácil, especialmente para el chico de una ciudad pequeña John Nolan que, después de un incidente que cambia su vida, está persiguiendo su sueño de ser un oficial de policía de ...",
     "author": "TMDB",
     "url_img": "https://image.tmdb.org/t/p/original/6iNWfGVCEfASDdlNb05TP5nG0ll.jpg"
+  },
+  {
+    "title": "Solo asesinatos en el edificio (2021)",
+    "location": "Tres extraños que comparten la obsesión por los crímenes reales y de repente se ven envueltos en uno al investigar la misteriosa muerte de un vecino en su edificio de Nueva York.",
+    "author": "TMDB",
+    "url_img": "https://image.tmdb.org/t/p/original/5GLTnUnyGVA2jGFFG9VcWRQGlM8.jpg"
   },
   {
     "title": "Ley y orden (1990)",
@@ -144,16 +138,34 @@
     "url_img": "https://image.tmdb.org/t/p/original/hrfP9BQ4mOMZOa8nHbFJLSDHBLz.jpg"
   },
   {
+    "title": "Anatomía de Grey (2005)",
+    "location": "La vida de Meredith Grey no es nada fácil. Intenta tomar las riendas de su vida, aunque su trabajo sea de esos que te hacen la vida imposible. Meredith es una cirujana interna de primer año en el Hosp...",
+    "author": "TMDB",
+    "url_img": "https://image.tmdb.org/t/p/original/A4NwkQXTXElE5iAsne5RpvS8R2Z.jpg"
+  },
+  {
+    "title": "라디오스타 (2007)",
+    "location": "“Radio Star” es un programa de entrevistas musicales surcoreano donde los invitados y los presentadores hablan abierta e íntimamente sobre sus vidas, su pasado y su trabajo. Forma parte del bloque de ...",
+    "author": "TMDB",
+    "url_img": "https://image.tmdb.org/t/p/original/kCd0rmnNwCd3sgupO9DqSi9aHa0.jpg"
+  },
+  {
     "title": "Solo en casa (2013)",
     "location": "Puede ser una insignia de honor estar \"soltero\". “I Live Alone” es una serie de telerrealidad surcoreana de estilo documental que sigue a los miembros de un club autoformado llamado Rainbow, que está ...",
     "author": "TMDB",
     "url_img": "https://image.tmdb.org/t/p/original/sztoil0XfQ0cSHy4PXmYW6uAdfQ.jpg"
   },
   {
-    "title": "Anatomía de Grey (2005)",
-    "location": "La vida de Meredith Grey no es nada fácil. Intenta tomar las riendas de su vida, aunque su trabajo sea de esos que te hacen la vida imposible. Meredith es una cirujana interna de primer año en el Hosp...",
+    "title": "Watch What Happens Live with Andy Cohen (2009)",
+    "location": "",
     "author": "TMDB",
-    "url_img": "https://image.tmdb.org/t/p/original/A4NwkQXTXElE5iAsne5RpvS8R2Z.jpg"
+    "url_img": "https://image.tmdb.org/t/p/original/hINekSpbcBxjnjGqmIm6I4bz2ab.jpg"
+  },
+  {
+    "title": "美顺与长生 (2026)",
+    "location": "",
+    "author": "TMDB",
+    "url_img": "https://image.tmdb.org/t/p/original/qMXxIXAcf82eBcyUC20JwbL4zeX.jpg"
   },
   {
     "title": "Hombres en una Misión (2015)",
@@ -162,21 +174,9 @@
     "url_img": "https://image.tmdb.org/t/p/original/a8a8z4aJr40zYgRMfmSESppX2eO.jpg"
   },
   {
-    "title": "미운 우리 새끼 (2016)",
-    "location": "",
-    "author": "TMDB",
-    "url_img": "https://image.tmdb.org/t/p/original/vrLDuQ5L45f7vFWpMT17WopdWx0.jpg"
-  },
-  {
     "title": "相棒 (2002)",
     "location": "",
     "author": "TMDB",
     "url_img": "https://image.tmdb.org/t/p/original/xkRI8RfjnMTDn8d9otLYneMzsJx.jpg"
-  },
-  {
-    "title": "Amazing Saturday: Music Bites (2018)",
-    "location": "Un grupo de celebridades hambrientas escuchan melodías poppin ', desde éxitos recientes hasta los favoritos de todos los tiempos, para dictar correctamente una parte de la letra. Las canciones pueden ...",
-    "author": "TMDB",
-    "url_img": "https://image.tmdb.org/t/p/original/pNdUVPm6RwvG9Ycd2cuYpLbM7lk.jpg"
   }
 ]
